@@ -8,6 +8,7 @@
 | [STPMIC1BPQR](https://www.mouser.de/ProductDetail/STMicroelectronics/STPMIC1BPQR)                                               | Power Management IC                     | [Link](https://www.mouser.de/datasheet/2/389/stpmic1-1621294.pdf)              |
 | [STM32MP157AAB3](https://www.mouser.de/ProductDetail/511-STM32MP157AAB3)                                                        | Micro Processor                         |                                                                                |
 | [MCP73830](https://www.mouser.de/ProductDetail/Microchip-Technology-Atmel/MCP73830T-2AAI-MYY?qs=DfG0HhEx1UUEr%2FUp7R8jlw%3D%3D) | Li-Polymer Charge Management Controller | [Link](https://www.mouser.de/datasheet/2/268/MCHP_S_A0008920184_1-2520944.pdf) |
+| [MT41K256M16TW-107:P](https://www.mouser.de/ProductDetail/340-265846-TRAY)                                                      | SDRAM - DDR3L                           | [Link](https://www.mouser.de/datasheet/2/671/4Gb_DDR3L-1283964.pdf)            |
 
 ## Bibliography
 - [ STM32MP151/153/157 MPU lines and STPMIC1 integration on a battery powered application](https://www.st.com/resource/en/application_note/an5260-stm32mp151153157-mpu-lines-and-stpmic1-integration-on-a-battery-powered-application-stmicroelectronics.pdf) 
