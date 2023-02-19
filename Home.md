@@ -5,8 +5,8 @@
 |                                                               IC                                                                |               Description               |                                   Datasheet                                    |
 | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------ |
 | [STC3115](https://www.mouser.de/ProductDetail/511-STC3117IJT)                                                                   | Battery Management Gas gauge IC         |                                                                                |
-| [STPMIC1BPQR](https://www.mouser.de/ProductDetail/STMicroelectronics/STPMIC1BPQR)                                               | Micro Processor                         | [Link](https://www.mouser.de/datasheet/2/389/stpmic1-1621294.pdf)              |
-| [STM32MP157AAB3](https://www.mouser.de/ProductDetail/511-STM32MP157AAB3)                                                        | Power Management IC                     |                                                                                |
+| [STPMIC1BPQR](https://www.mouser.de/ProductDetail/STMicroelectronics/STPMIC1BPQR)                                               | Power Management IC                     | [Link](https://www.mouser.de/datasheet/2/389/stpmic1-1621294.pdf)              |
+| [STM32MP157AAB3](https://www.mouser.de/ProductDetail/511-STM32MP157AAB3)                                                        | Micro Processor                         |                                                                                |
 | [MCP73830](https://www.mouser.de/ProductDetail/Microchip-Technology-Atmel/MCP73830T-2AAI-MYY?qs=DfG0HhEx1UUEr%2FUp7R8jlw%3D%3D) | Li-Polymer Charge Management Controller | [Link](https://www.mouser.de/datasheet/2/268/MCHP_S_A0008920184_1-2520944.pdf) |
 
 ## Bibliography
