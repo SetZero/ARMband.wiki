@@ -10,6 +10,7 @@
 | [MCP73830](https://www.mouser.de/ProductDetail/Microchip-Technology-Atmel/MCP73830T-2AAI-MYY?qs=DfG0HhEx1UUEr%2FUp7R8jlw%3D%3D) | Li-Polymer Charge Management Controller | [Link](https://www.mouser.de/datasheet/2/268/MCHP_S_A0008920184_1-2520944.pdf)                               |
 | [MT41K256M16TW-107:P](https://www.mouser.de/ProductDetail/340-265846-TRAY)                                                      | SDRAM - DDR3L                           | [Link](https://www.mouser.de/datasheet/2/671/4Gb_DDR3L-1283964.pdf)                                          |
 | [S40FC004C1B2C00000](https://www.mouser.de/ProductDetail/SkyHigh-Memory/S40FC004C1B2C00000?qs=OlC7AqGiEDnnqQ4BF5kidg%3D%3D)     | eMMC 4GB e.MMC5.1                       | [Link](https://www.mouser.de/datasheet/2/980/SkyHigh_Memory_4GB_153_ball_VFBGA_eMMC_5.1_Data_Sh-1812167.pdf) |
+| [nRF52832](https://www.mouser.de/ProductDetail/Nordic-Semiconductor/nRF52832-CIAA-R7?qs=74EMXstkWMX5OicU6C8IPA%3D%3D)           | Bluetooth + NFC                         | [Link](https://www.mouser.de/datasheet/2/297/nRF52832_PS_v1_8-2942485.pdf)                                   |
 
 ### Additional ICs for Future Projects
 
