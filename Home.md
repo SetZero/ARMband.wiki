@@ -22,4 +22,5 @@
 - [ STM32MP151/153/157 MPU lines and STPMIC1 integration on a battery powered application](https://www.st.com/resource/en/application_note/an5260-stm32mp151153157-mpu-lines-and-stpmic1-integration-on-a-battery-powered-application-stmicroelectronics.pdf) 
 - [STM32MP1 Series DDR memory routing guidelines](https://www.st.com/resource/en/application_note/an5122-stm32mp1-series-ddr-memory-routing-guidelines-stmicroelectronics.pdf)
 - [STWiki](https://wiki.st.com/stm32mpu/wiki/Main_Page)
+- [Board Schematics](https://wiki.st.com/stm32mpu/wiki/STM32MP15_resources)
 
