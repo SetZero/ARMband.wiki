@@ -24,3 +24,6 @@
 - [STWiki](https://wiki.st.com/stm32mpu/wiki/Main_Page)
 - [Board Schematics](https://wiki.st.com/stm32mpu/wiki/STM32MP15_resources)
 
+## RAM Routing:
+
+![image](https://github.com/SetZero/ARMband/assets/6242238/7cf99a3b-42bf-4fee-815f-036f394e9e5b)
