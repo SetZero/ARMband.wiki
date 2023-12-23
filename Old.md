@@ -1,4 +1,4 @@
-# HOME
+# Home
 ## Information
 <img width="738" alt="image" src="https://user-images.githubusercontent.com/6242238/219962421-7bd7a24f-0436-4432-9acd-b5763e890330.png">
 
