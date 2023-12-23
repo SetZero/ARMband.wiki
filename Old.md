@@ -28,3 +28,8 @@
 ## RAM Routing
 
 ![image](https://github.com/SetZero/ARMband/assets/6242238/7cf99a3b-42bf-4fee-815f-036f394e9e5b)
+
+# Version 2.0 Ideas
+## Wifi Chip:
+
+- https://www.mouser.de/ProductDetail/Murata-Electronics/LBEE5PK2BC-771?qs=TCDPyi3sCW0puOSeTzFnQw%3D%3D
