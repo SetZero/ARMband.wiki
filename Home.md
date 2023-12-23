@@ -1,7 +1,8 @@
 # Sensors
 
 ## Accelerometer and Gyro
-## NFC+ Wireless Charging
+## NFC
+## Wireless Charging (Qi)
 ## Gas Gauge
 ## Normal Power Supply
 ## Heartrate Sensor
