@@ -5,6 +5,7 @@
 ## NFC
 [nRF52832-CIAA-G-R7](https://www.mouser.de/ProductDetail/Nordic-Semiconductor/nRF52832-CIAA-G-R7?qs=TCDPyi3sCW0%252B18bmEBENMQ%3D%3D)
 ## Gas Gauge
+[BQ27427YZFR](https://www.mouser.de/ProductDetail/Texas-Instruments/BQ27427YZFR?qs=rQFj71Wb1eU5v%2FHj43hVJQ%3D%3D)
 ## Normal Power Supply
 ## Heartrate Sensor
 ## Bloodsugar Sensor
