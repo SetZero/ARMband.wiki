@@ -7,6 +7,7 @@
 ## Gas Gauge
 [BQ27427YZFR](https://www.mouser.de/ProductDetail/Texas-Instruments/BQ27427YZFR?qs=rQFj71Wb1eU5v%2FHj43hVJQ%3D%3D)
 ## Normal Power Supply
+[BQ25622E](https://www.ti.com/lit/ds/symlink/bq25622e.pdf?ts=1703431102916&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ25622E)
 ## Heartrate Sensor
 ## Bloodsugar Sensor
 ## Display Connector
