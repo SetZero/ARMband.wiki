@@ -15,4 +15,4 @@
 ## Wifi
 ## Vibration Motor (push notifications)
 ## Wireless Charging (Qi)
-# POGO
+# Pogo Pin adapter
