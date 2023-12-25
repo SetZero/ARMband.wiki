@@ -11,6 +11,7 @@
 ## Heartrate+Bloodsugar  Sensor
 [MAX30102](https://www.mouser.de/ProductDetail/Analog-Devices-Maxim-Integrated/MAX30102EFD%2bT?qs=nVS1qgv%252BQrkHA4%2FoFYriFA%3D%3D)
 ## Display Connector
+[AXF5D3012](https://www.mouser.de/ProductDetail/Panasonic-Industrial-Devices/AXF5D3012?qs=W0yvOO0ixfF77ugR%2FFyGrQ%3D%3D)
 ## Bluetooth
 ## Wifi
 ## Vibration Motor (push notifications)
