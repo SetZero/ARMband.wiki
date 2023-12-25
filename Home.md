@@ -16,4 +16,4 @@
  none
 ## Vibration Motor (push notifications)
 ## Wireless Charging (Qi)
-# Pogo Pin adapter
+## Pogo Pin adapter
