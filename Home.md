@@ -19,7 +19,9 @@
 ## Pogo Pin adapter
 ## Power Supply
 ### 1V8
-[S-85M1AC18-H6T6S](https://www.mouser.de/ProductDetail/ABLIC/S-85M1AC18-H6T6S?qs=gZXFycFWdANAh6IWGHOSgg%3D%3D)
-[TPS62293DRVR](https://www.mouser.de/ProductDetail/Texas-Instruments/TPS62293DRVR?qs=wkx8pu8tL7L9AhZ3o36utg%3D%3D)
+
+* ~[S-85M1AC18-H6T6S](https://www.mouser.de/ProductDetail/ABLIC/S-85M1AC18-H6T6S?qs=gZXFycFWdANAh6IWGHOSgg%3D%3D)~
+* [TPS62293DRVR](https://www.mouser.de/ProductDetail/Texas-Instruments/TPS62293DRVR?qs=wkx8pu8tL7L9AhZ3o36utg%3D%3D)
+
 ### 3V3
 [TPS62291DRVR](https://www.mouser.de/ProductDetail/Texas-Instruments/TPS62291DRVR?qs=WxL8HmPi5r5oemxPY8jLwQ%3D%3D)
