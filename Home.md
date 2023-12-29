@@ -17,3 +17,6 @@
 ## Vibration Motor (push notifications)
 ## Wireless Charging (Qi)
 ## Pogo Pin adapter
+## Power Supply
+# 1V8
+[S-85M1AC18-H6T6S](https://www.mouser.de/ProductDetail/ABLIC/S-85M1AC18-H6T6S?qs=gZXFycFWdANAh6IWGHOSgg%3D%3D)
